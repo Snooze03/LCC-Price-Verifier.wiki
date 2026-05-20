@@ -1,4 +1,4 @@
 * [[Home]]
-* [[ystem Architecture & Overview]]
+* [[System Architecture & Overview]]
 * [[Tech Stack & Development Tools]]
 * [[Getting Started]]
