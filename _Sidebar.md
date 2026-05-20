@@ -1,5 +1,5 @@
 ### Navigation
 * [[Home]]
 * [[System Architecture]]
-* [[Tech Stack & Development Tools|Tech-Stack-and-Tools]]
+* [[Tech Stack & Development Tools]]
 * [[Getting Started]]
