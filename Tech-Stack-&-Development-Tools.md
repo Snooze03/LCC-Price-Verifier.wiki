@@ -1,8 +1,13 @@
 This page outlines the core technologies, frameworks, and specialized tools that power the project. If you are introducing a new dependency or utility, please update this page and document the rationale.
 
+## Contents:
+1. 
+
 ### Core Technology Stack
-| Layer| Technology | Version/Specification |Rationale |
-| :--- | :--- | :--- | :--- |
-| **Language** | JavaScript | Local development server port |
-| **Env** | `development` | Enables detailed error logging and hot reloading |
-| **DB_Host** | `127.0.0.1` | Points to the local MySQL instance |
+| Layer| Technology |Rationale |
+| :--- | :--- | :--- |
+| **Language** | JavaScript | One Language for all layers in the monorepo, keeping context switching to a minimum. |
+| **Runtime** | Bun | Replaces Node because its faster and has better hot reloading and error logs. |
+| **Database** | MySQL | Adapted because its what being used in the local server environments and store deployment targets. |
+
+### Central Server Stack
