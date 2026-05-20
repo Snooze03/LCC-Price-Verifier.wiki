@@ -26,8 +26,24 @@ This table outlines the foundational technologies shared across all system layer
 | Layer| Technology |Rationale |
 | :--- | :--- | :--- |
 | **Framework** | React |  |
-| **Build Tool** | Vite|  |
+| **Build Tool** | Vite |  |
+| **Routing** | React Router|  |
 | **Styling** | TailwindCSS|  |
 | **Components** | Shadcn | |
 | **Queries** | Tanstack Query | |
 | **Form Handler** | React Hook Form | |
+
+### Local Client Stack
+| Layer| Technology |Rationale |
+| :--- | :--- | :--- |
+| **Framework** | Expo React Native |  |
+| **Build Tool** | Android Studio |  |
+| **Routing** | Expo Router|  |
+| **Queries** | Tanstack Query | |
+| **Global State** | Jotai |  |
+
+### Local Server Stack
+| Layer| Technology |Rationale |
+| :--- | :--- | :--- |
+| **Framework** | Fastify |  |
+| **Database Connector** | Fastify-MySQL | |
