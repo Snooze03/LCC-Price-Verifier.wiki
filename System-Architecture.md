@@ -1,4 +1,4 @@
-This monorepo contains two local clients and two local servers. Together, these four independent systems interlock to have a production ready price verifier.
+This **monorepo** contains two local clients and two local servers. Together, these four independent systems interlock to have a production ready price verifier.
 
 # System Overview
 ![PriceVer System Design](https://raw.githubusercontent.com/Snooze03/LCC-Price-Verifier/master/.github/wiki-images/PriceVer%20System%20Design.png)
@@ -15,3 +15,5 @@ This monorepo contains two local clients and two local servers. Together, these 
 
 ### Local Client
 1. The **Android app** installed on the store terminal. It triggers when a barcode is scanned and sends an HTTP request to the `Local Server` to fetch the item's price and details.
+
+
