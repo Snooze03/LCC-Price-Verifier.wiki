@@ -52,9 +52,9 @@ bun i
 3. Populate the `.env` variables
 
 
-## 5.1 Running Central Server
+## 5.1 Running Monorepo
 
-### Prerequisites
+### Central Server Prerequisites
 1. **Database:** Ensure you have a **new**, active, and empty database instance ready.
 2. **Environment Configuration:** Ensure `.env` is populated with the **new** database credentials.
 3. **Random Keys:** Populate the `random keys` env variables with secure characters, and do not loose it especially in production.
@@ -79,29 +79,23 @@ DATABASE_PORT=3306
 ```
 
 
-## 5.2 Running Central Client
-1. Navigate (`cd`) into `local_client`
+## 5.2 Running Central Server and Client, and Local Server
+1. Navigate (`cd`) into `central_client`/`central_server`/`local_server`
 2. Run the server
 ```bash
 bun run dev
 ```
-
-## 5.3 Running Local Server
-1. Navigate (`cd`) into `local_server`
-2. Run the server
-```bash
-bun run dev
-```
-3. A cli prompt will
 
 ## 5.4 Running Local Client
 ### Prerequisites
-1. **[Expo Go App](https://expo.dev/go) | SDK 54:** Install this in the price verifier device
-2. Navigate (`cd`) into `local_client`
-3. Run the server
+1. **[Expo Go App](https://expo.dev/go) | SDK 54:** Install this on the price verifier device.
+
+- Navigate (`cd`) into `local_client`
+- Run the server
 ```bash
 bun x expo start
 ```
+> 💡 **Note:** Always test the application on the actual device. What works on the web might not always work on the device.
 
 
 - android studio
