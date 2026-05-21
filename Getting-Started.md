@@ -51,10 +51,7 @@ bun i
 2. Copy the `.example.env` to the same directory and rename it to `.env`
 3. Populate the `.env` variables
 
-
-## 5.1 Running Monorepo
-
-### Central Server Prerequisites
+### Central Server env
 1. **Database:** Ensure you have a **new**, active, and empty database instance ready.
 2. **Environment Configuration:** Ensure `.env` is populated with the **new** database credentials.
 3. **Random Keys:** Populate the `random keys` env variables with secure characters, and do not loose it especially in production.
@@ -78,32 +75,22 @@ DATABASE_PORT=3306
 # -----------------------------------------
 ```
 
+### Local & Central Client and Local Server env
+- **Production:** Should be the DNS of the `central_server` (e.g., https://central-server...)
+- **In Development:** The local endpoint of the `central_server` (e.g., http://127.0.0.1:3002)
 
-## 5.2 Running Central Server and Client, and Local Server
-1. Navigate (`cd`) into `central_client`/`central_server`/`local_server`
-2. Run the server
-```bash
-bun run dev
-```
 
-## 5.4 Running Local Client
+## 5 Running the Application Layers
+
+The project layers use standardized development workflows. Ensure your dependencies are installed and `.env` files are configured before executing the startup commands below.
 ### Prerequisites
 1. **[Expo Go App](https://expo.dev/go) | SDK 54:** Install this on the price verifier device.
-
-- Navigate (`cd`) into `local_client`
-- Run the server
-```bash
-bun x expo start
-```
 > 💡 **Note:** Always test the application on the actual device. What works on the web might not always work on the device.
+### Quick Reference Execution Table
 
-
-- android studio
-- setup java home using the java 17 adoptium
-- [Article](https://mkyong.com/java/how-to-set-java_home-on-windows-10/)
-- to build open android studio and open a terminal cd into the local_client/android directory
-- type the following command
-```bash
-.\gradlew assembleRelease
-```
-
+| Layer| Local Development Command / Workflow |
+| :--- | :--- |
+| `central_server` | `cd central_server`<br>`bun prisma generate` *(First time setup)*<br>`bun prisma db push` *(First time setup)*<br>`bun run dev` |
+| `central_client` | `cd central_client`<br>`bun run dev` |
+| `local_server` | `cd local_server`<br>`bun run dev` *(Launches interactive terminal CLI)* |
+| `local_client` | `cd local_client` <br>`bun x expo start` |
