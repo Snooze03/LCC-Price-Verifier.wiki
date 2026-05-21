@@ -37,7 +37,7 @@ This table outlines the foundational technologies shared across all system layer
 | Layer| Technology |Rationale |
 | :--- | :--- | :--- |
 | **Framework** | Expo React Native |  |
-| **Build Tool** | Android Studio | Needed to compile the native code, run the device emulator, and bundle the app for actual store hardware. |
+| **Build Tool** | Android Studio | Used to bundle the app to apk. |
 | **Routing** | Expo Router| Maps our folder structure directly to mobile screens, keeping app navigation working just like web routes. |
 | **Queries** | Tanstack Query | Shared from the web stack to handle network requests, retries, and data caching on the mobile side. |
 | **Global State** | Jotai | A minimal, atomic state manager that handles shared app state. |
