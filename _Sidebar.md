@@ -4,7 +4,9 @@
 
 * **Engineering & Design**
   * [[System Architecture]]
+  * [[Database Schema & Models]]
   * [[Tech Stack & Development Tools]]
+  
 
 
 * **Development & Operations**
