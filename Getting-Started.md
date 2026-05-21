@@ -24,10 +24,13 @@ This onboarding wiki details how to set up the development and run the developme
 Before cloning the repository, ensure your machine has the following core tools. If any of these utilities are missing, download and configure them before moving forward.
 
 ### System Pre-requisites
-*   **[Git](https://git-scm.com/install/windows)**
-*   **[Android Studio](https://developer.android.com/studio)**
-*   **[Bun](https://bun.com/)**
-*   **[Java 17](https://adoptium.net/temurin/releases?version=17&os=any&arch=any)**
+
+| Tool | Download | Guide |
+|-------|-----|------------|
+| Git | [Download](https://git-scm.com/install/windows) | [Git Initial Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) |
+| Android Studio | [Download](https://developer.android.com/studio)| |
+| Bun | [Download](https://bun.com/) | [Documentation](https://bun.com/docs/guides) |
+| Java 17 | [Download](https://adoptium.net/temurin/releases?version=17&os=any&arch=any) | [java_home Setup](https://mkyong.com/java/how-to-set-java_home-on-windows-10/) |
 
 ## 2. Cloning the Repository
 
