@@ -1,13 +1,14 @@
-## Contents
-1. asd
-2. asd
+# Developer Getting Started Guide
 
-### Development Environment Setup
-1. Clone the repository
-```
-git clone https://github.com/Snooze03/LCC-Price-Verifier.git
-```
-2. Open it in your editor of choice but preferably VsCode or VsCodium
+This onboarding wiki details how to set up your environment, and run the complete monorepo locally.
 
-#### Install Depenencies
-1. 
+---
+
+## 1. Local Environment Requirements
+
+Before cloning the repository, ensure your local environment has the following tools, if not download them.
+
+### System Pre-requisites
+*   **[Git](https://git-scm.com/install/windows)**
+*   **[Android Studio](https://developer.android.com/studio)**
+*   **[Bun](https://bun.com/)**
