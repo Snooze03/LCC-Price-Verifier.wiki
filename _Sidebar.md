@@ -1,5 +1,3 @@
-### Project Documentation
-
 * **Welcome & Overview**
   * [[Home]]
   * [[Getting Started]] *(Local Setup)*
