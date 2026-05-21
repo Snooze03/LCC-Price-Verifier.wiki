@@ -1,4 +1,4 @@
-This page outlines the database schema and relationships.
+This page outlines the database schema and relationships for `central_server`
 
 ---
 
