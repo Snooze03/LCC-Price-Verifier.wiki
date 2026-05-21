@@ -4,6 +4,21 @@ This onboarding wiki details how to set up the development and run the developme
 
 ---
 
+## Contents
+
+1. [Local Environment Requirements](#1-local-environment-requirements)
+   * [System Pre-requisites](#system-pre-requisites)
+2. [Cloning the Repository](#2-cloning-the-repository)
+   * [Why this is mandatory](#why-this-is-mandatory)
+3. [Installing Dependencies](#3-installing-dependencies)
+   * [Step-by-Step Installation](#step-by-step-installation)
+4. [Env Setup](#4-env-setup)
+   * [Central Server env](#central-server-env)
+   * [Local & Central Client and Local Server env](#local--central-client-and-local-server-env)
+5. [Running the Application Layers](#5-running-the-application-layers)
+   * [Prerequisites](#prerequisites)
+   * [Quick Reference Execution Table](#quick-reference-execution-table)
+
 ## 1. Local Environment Requirements
 
 Before cloning the repository, ensure your machine has the following core tools. If any of these utilities are missing, download and configure them before moving forward.
