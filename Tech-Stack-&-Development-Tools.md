@@ -49,6 +49,7 @@ These frameworks are selectively shared across specific layers to maintain archi
 | :--- | :--- | :--- |
 | **Framework** | Expo React Native | Lets us build fast using our existing JavaScript and React knowledge. |
 | **Build Tool** | Android Studio | Used to bundle the application for apk release. |
+| **Development Sandbox** | Expo Go App v.54 | Used to preview live changes and test the application without building the apk. |
 | **Routing** | Expo Router| Maps our folder structure directly to mobile screens, keeping app navigation working just like web routes. |
 | **Queries** | Tanstack Query | *(See Shared Ecosystem)* Reused on the mobile side to handle offline caching and network retry behaviors. |
 | **Global State** | Jotai | A minimal, atomic state manager that handles shared app state. |
