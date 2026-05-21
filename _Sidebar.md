@@ -5,7 +5,7 @@
 * ** Engineering & Design**
   * [[System Architecture]]
   * [[Tech Stack & Development Tools]]
-  * [[Database Schema & Models]]
+
 
 * ** Development & Operations**
   * [[Contribution Guidelines]] *(Git Workflow & Linting)*
