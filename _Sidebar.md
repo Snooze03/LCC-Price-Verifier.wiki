@@ -9,7 +9,10 @@
   
 
 
-* **Development & Operations**
-  * [[Contribution Guidelines]] *(Git Workflow & Linting)*
-  * [[API Reference & Integrations]]
-  * [[Deployment & CI/CD]]
+* **Development**
+  * [[Central Server]]
+    * [[API Reference]]
+  * [[Central Client]]
+
+* **Deployment**
+  * [[Deployment]]
