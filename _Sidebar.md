@@ -24,7 +24,6 @@
   * [[Local Client]]
     * [[How the System Works]]
     * [[API Reference]]
-    * [[API Reference]]
     * [[Building the APK]]
 
 
