@@ -9,6 +9,7 @@
   
 * **Development**
   * [[Central Server]]
+    * [[Database Schema Reference]]
     * [[API Reference]]
   * [[Central Client]]
     * [[some page here]]
