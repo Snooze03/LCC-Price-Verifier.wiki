@@ -28,7 +28,7 @@ cd android
 .\gradlew assembleRelease
 ```
 
-> ⏱️ Initial Build Overhead Notice: The initial build process requires clean caching cycles and will take roughly **30 minutes** on average to compile as it downloads specific dependencies and compiles native assets. Subsequent delta builds leverage local build caches and will run significantly faster, taking only **1 to 5 minutes**.
+> ⏱️ **Initial Build Overhead Notice:** The initial build process requires clean caching cycles and will take roughly **30 minutes** on average to compile as it downloads specific dependencies and compiles native assets. Subsequent delta builds leverage local build caches and will run significantly faster, taking only **1 to 5 minutes**.
 
 ### Step 5: Locating the Output Binary
 Once the Gradle tool compiler completely finishes execution with a BUILD SUCCESSFUL string, you can retrieve your production-ready distribution package file at the following destination:
