@@ -22,7 +22,3 @@
   * [[Local Client]]
     * [[API Reference]]
     * [[Building the APK]]
-
-
-* **Deployment**
-  * [[Deployment]]
