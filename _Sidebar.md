@@ -17,6 +17,6 @@
   * [[Local Server]]
     * [[API/Routes Reference]]
   * [[Local Client]]
-    * [[API Reference]]
+    * [[API/Route Reference]]
     * [[Changing the Selected Branch]]
     * [[Building the APK]]
