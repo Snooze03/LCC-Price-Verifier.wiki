@@ -4,8 +4,8 @@
 
 * **Engineering & Design**
   * [[System Architecture]]
-    * [[How the System Works]]
     * [[Database Schema & Models]]
+    * [[How the System Works]]
   * [[Tech Stack & Development Tools]]
   
 * **Development**
