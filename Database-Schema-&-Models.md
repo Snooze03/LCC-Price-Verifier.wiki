@@ -22,8 +22,8 @@ The diagram below represents the current database structure. If you modify the P
 | `id` | `Int` | `PK`, `Autoincrement` | Primary key identifier for the configuration. |
 | `store_id` | `Int` | `FK`, `Indexed` | Foreign key referencing `stores.store_id`. |
 | `connection_type` | `Enum` | `config_connection_type` | Database connection type (`mysql`, `mariadb`, `postgres`). |
-| `db_user` | `String` | `VarChar(255)` | Database use in the local store. |
-| `db_password` | `String` | `VarChar(255)` | Password for the database user. |
+| `db_user` | `String` | `VarChar(255)` | Database `user` in the local store. |
+| `db_password` | `String` | `VarChar(255)` | Password for the database `user`. |
 | `host` | `String` | `VarChar(255)` | Host of Database. |
 | `port` | `String` | `VarChar(255)` | Port of database. |
 | `db_name` | `String` | `VarChar(255)` | Database instance name. |
