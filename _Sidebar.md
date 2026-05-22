@@ -15,8 +15,6 @@
   * [[Central Client]]
     * [[some page here]]
   * [[Local Server]]
-    * [[CLI Reference]]
-    * [[Plugins]]
     * [[API/Routes Reference]]
   * [[Local Client]]
     * [[API Reference]]
