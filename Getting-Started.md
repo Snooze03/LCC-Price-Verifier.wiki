@@ -102,7 +102,7 @@ DATABASE_PORT=3306
 
 The project layers use standardized development workflows. Ensure your dependencies are installed and `.env` files are configured before executing the startup commands below.
 ### Prerequisites
-1. **[Expo Go App](https://expo.dev/go) | SDK 54:** Install this on the price verifier device.
+- **[Expo Go App](https://expo.dev/go) | SDK 54:** Install this on the price verifier device.
 > 💡 **Note:** Always test the application on the actual device. What works on the web might not always work on the device.
 ### Quick Reference Execution Table
 
