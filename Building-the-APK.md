@@ -1,5 +1,3 @@
-# Standalone APK Generation Guide
-
 This guide walks you through the step-by-step procedure required to generate a standalone release APK for the `local_client`.
 
 ---
