@@ -1,0 +1,1 @@
+This page contains documentation regarding the Local client (The PriceVer Appliation)
