@@ -10,8 +10,8 @@ The diagram below represents the current database structure. If you modify the P
 ## Stores Model
 | Field | Type | Modifiers | Description |
 | :--- | :--- | :--- | :--- |
-| `store_id` | `Int` | `PK` | Unique identifier for the store. Primary key. |
 | `id` | `Int` | `Unique`, `Autoincrement` | Unique auto-incrementing surrogate identifier. |
+| `store_id` | `Int` | `PK` | Unique identifier for the store. Primary key. |
 | `password` | `String` | `VarChar(255)` | Password for the store account. |
 | `location` | `String` | `VarChar(255)` | Physical location, city, or branch name descriptor. |
 | `endpoint` | `String` | `VarChar(255)`, `default("10.0.3.46:3306")` | The endpoint the `local_client` uses to fetch requests. |
