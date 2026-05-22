@@ -9,13 +9,22 @@
   
 * **Development**
   * [[Central Server]]
+    * [[How the System Works]]
     * [[Database Schema Reference]]
-    * [[API Reference]]
+    * [[Plugins]]
+    * [[API/Routes Reference]]
   * [[Central Client]]
+    * [[How the System Works]]
     * [[some page here]]
   * [[Local Server]]
-    * [[some page here 2]]
+    * [[How the System Works]]
+    * [[CLI Reference]]
+    * [[Plugins]]
+    * [[API/Routes Reference]]
   * [[Local Client]]
+    * [[How the System Works]]
+    * [[API Reference]]
+    * [[API Reference]]
     * [[Building the APK]]
 
 
