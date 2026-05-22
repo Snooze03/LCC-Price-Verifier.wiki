@@ -12,6 +12,3 @@ To decouple individual store routing information from hardcoded application logi
 ### 📡 Local Store Network Requirements 
 For the system to function correctly inside a physical store environment, **the `local_client` and the `local_server` instance must be connected to the exact same local area network (LAN).** 
   - Because local branch subnets use isolated IP spaces, network packets cannot route successfully if device interfaces operate across disparate network segments.
-
-## Changing the Selected Branch (App Reset)
-
