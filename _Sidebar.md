@@ -12,8 +12,6 @@
   * [[Central Server]]
     * [[Database Schema Reference]]
     * [[API/Routes Reference]]
-  * [[Central Client]]
-    * [[some page here]]
   * [[Local Server]]
     * [[API/Route Reference]]
   * [[Local Client]]
