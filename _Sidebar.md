@@ -11,7 +11,6 @@
 * **Development**
   * [[Central Server]]
     * [[Database Schema Reference]]
-    * [[Plugins]]
     * [[API/Routes Reference]]
   * [[Central Client]]
     * [[some page here]]
